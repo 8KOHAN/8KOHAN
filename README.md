@@ -129,15 +129,10 @@
   <img src="https://img.shields.io/badge/aiogram-18181B?style=for-the-badge&logo=telegram&logoColor=white" alt="aiogram" />
 
   <!-- Асинхронность, API и взаимодействие -->
-  <img src="https://img.shields.io/badge/asyncio-18181B?style=for-the-badge&logo=python&logoColor=white" alt="asyncio" />
   <img src="https://img.shields.io/badge/REST%20API-18181B?style=for-the-badge" alt="REST API" />
 
   <!-- Работа с данными и архитектура -->
   <img src="https://img.shields.io/badge/SQLAlchemy-18181B?style=for-the-badge&logo=sqlalchemy&logoColor=D71F00" alt="SQLAlchemy" />
-  <img src="https://img.shields.io/badge/ORM-18181B?style=for-the-badge" alt="ORM" />
-  <img src="https://img.shields.io/badge/Dapper-18181B?style=for-the-badge" alt="Dapper" />
-  <img src="https://img.shields.io/badge/Entity%20Framework%20Core-18181B?style=for-the-badge&logo=dotnet&logoColor=512BD4" alt="Entity Framework Core" />
-  <img src="https://img.shields.io/badge/ADO.NET-18181B?style=for-the-badge&logo=dotnet&logoColor=512BD4" alt="ADO.NET" />
   <img src="https://img.shields.io/badge/FSD-18181B?style=for-the-badge" alt="Feature-Sliced Design" />
   <img src="https://img.shields.io/badge/OOP-18181B?style=for-the-badge" alt="OOP" />
 </p>
