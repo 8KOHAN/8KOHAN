@@ -79,7 +79,6 @@
   <img src="https://skillicons.dev/icons?i=js&theme=dark" width="60" height="60" alt="JavaScript" />
   <img src="https://skillicons.dev/icons?i=ts&theme=dark" width="60" height="60" alt="TypeScript" />
   <img src="https://skillicons.dev/icons?i=cs&theme=dark" width="60" height="60" alt="C#" />
-  <img src="https://skillicons.dev/icons?i=cpp&theme=dark" width="60" height="60" alt="C++" />
   <img src="https://skillicons.dev/icons?i=html&theme=dark" width="60" height="60" alt="HTML" />
   <img src="https://skillicons.dev/icons?i=css&theme=dark" width="60" height="60" alt="CSS" />
   <img src="https://skillicons.dev/icons?i=react&theme=dark" width="60" height="60" alt="React" />
@@ -94,13 +93,9 @@
   <img src="https://skillicons.dev/icons?i=postgres&theme=dark" width="60" height="60" alt="PostgreSQL" />
   <img src="https://skillicons.dev/icons?i=sqlite&theme=dark" width="60" height="60" alt="SQLite" />
 
-  <!-- Среда разработки и инструменты -->
-  <img src="https://skillicons.dev/icons?i=pycharm&theme=dark" width="60" height="60" alt="PyCharm" />
-  <img src="https://skillicons.dev/icons?i=vscode&theme=dark" width="60" height="60" alt="Visual Studio Code" />
-  <img src="https://skillicons.dev/icons?i=visualstudio&theme=dark" width="60" height="60" alt="Visual Studio" />
+  <!-- инструменты -->
   <img src="https://skillicons.dev/icons?i=postman&theme=dark" width="60" height="60" alt="Postman" />
   <img src="https://skillicons.dev/icons?i=git&theme=dark" width="60" height="60" alt="Git" />
-  <img src="https://skillicons.dev/icons?i=github&theme=dark" width="60" height="60" alt="GitHub" />
 </p>
 
 <!-- Уровень 2: готовые бейджи -->
@@ -123,14 +118,6 @@
   <img src="https://img.shields.io/badge/Bootstrap-7952B3?logo=bootstrap&logoColor=white" alt="Bootstrap" />
   <img src="https://img.shields.io/badge/Firefox-FF7139?logo=firefoxbrowser&logoColor=white" alt="Firefox" />
 
-  <!-- ОС, управление и пакеты -->
-  <img src="https://img.shields.io/badge/Linux-FCC624?logo=linux&logoColor=black" alt="Linux" />
-  <img src="https://img.shields.io/badge/Ubuntu-E95420?logo=ubuntu&logoColor=white" alt="Ubuntu" />
-  <img src="https://img.shields.io/badge/Jira-0052CC?logo=jira&logoColor=fff" alt="Jira" />
-  <img src="https://img.shields.io/badge/NuGet-004880?logo=nuget&logoColor=fff" alt="NuGet" />
-  <img src="https://img.shields.io/badge/npm-CB3837?logo=npm&logoColor=fff" alt="npm" />
-  <img src="https://custom-icon-badges.demolab.com/badge/PowerShell-5391FE?logo=powershell-white&logoColor=fff" alt="PowerShell" />
-
   <!-- Практики и тестирование -->
   <img src="https://img.shields.io/badge/Pytest-fff?logo=pytest&logoColor=000" alt="Pytest" />
   <img src="https://img.shields.io/badge/Solid-2C4F7C?logo=solid&logoColor=fff" alt="SOLID" />
@@ -139,13 +126,11 @@
 <!-- Уровень 3: собственные бейджи Shields.io -->
 <p>
   <!-- Боты и AI-разработка -->
-  <img src="https://img.shields.io/badge/Telegram%20Bots-18181B?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram Bots" />
   <img src="https://img.shields.io/badge/aiogram-18181B?style=for-the-badge&logo=telegram&logoColor=white" alt="aiogram" />
 
   <!-- Асинхронность, API и взаимодействие -->
   <img src="https://img.shields.io/badge/asyncio-18181B?style=for-the-badge&logo=python&logoColor=white" alt="asyncio" />
   <img src="https://img.shields.io/badge/REST%20API-18181B?style=for-the-badge" alt="REST API" />
-  <img src="https://img.shields.io/badge/WebSocket-18181B?style=for-the-badge" alt="WebSocket" />
 
   <!-- Работа с данными и архитектура -->
   <img src="https://img.shields.io/badge/SQLAlchemy-18181B?style=for-the-badge&logo=sqlalchemy&logoColor=D71F00" alt="SQLAlchemy" />
