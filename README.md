@@ -1,7 +1,5 @@
 ![Header](https://capsule-render.vercel.app/api?type=waving&color=0:5c3508,18:9b5e0b,38:d99a22,55:ffd166,72:e8ad38,88:c88820,100:70420b&height=200&section=header&text=GERALT%20ROGER&fontSize=62&fontColor=fff5dc&fontAlignY=38&desc=ОСНОВАТЕЛЬ%20НОВОГО%20ПОРЯДКА&descSize=16&descColor=ffe0a0&descAlignY=62)
 
-<img width="1138" height="637" alt="Снимок экрана 2026-12-25 231558" src="https://github.com/user-attachments/assets/4e3869ae-efbb-4ee2-940f-b557869a4dfe" />
-
 Я — **Геральт Роджер.** Если ты ищешь здесь привычные стандарты, сначала убедись, что готов подвергнуть сомнению всё, на чём они держатся.
 
 > Мир полон решений, которые давно пора пересмотреть, — некоторые из них даже успели стать стандартом. Меня не устраивает, как устроен этот мир, и я намерен внести несколько существенных исправлений.
@@ -120,3 +118,5 @@
   <img src="https://img.shields.io/badge/FSD-18181B?style=for-the-badge" alt="Feature-Sliced Design" />
   <img src="https://img.shields.io/badge/OOP-18181B?style=for-the-badge" alt="OOP" />
 </p>
+
+<img width="1138" height="637" alt="Снимок экрана 2026-12-25 231558" src="https://github.com/user-attachments/assets/4e3869ae-efbb-4ee2-940f-b557869a4dfe" />
